@@ -1,0 +1,16 @@
+{
+  "name": "beyond-the-blue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "@fontsource/cormorant-garamond": "5.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

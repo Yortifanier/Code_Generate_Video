@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#187ba9">
+  <title>Beyond the Blue ｜ 向着更远的地方</title>
+  <style>/* styles */</style>
+</head>
+<body>
+  <canvas id="world" aria-label="盛夏海上列车，拖动改变视角，滚轮或双指缩放" tabindex="0"></canvas>
+  <div id="loading" role="status"><span>Beyond the Blue</span><i></i></div>
+  <div id="overlay">
+    <header>
+      <div class="signature">
+        <h1 lang="en">Beyond the Blue</h1>
+        <div class="chinese">向着更远的地方</div>
+      </div>
+      <div class="actions">
+        <button id="audio" type="button" title="开启环境声" aria-label="开启环境声" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path d="M11 4 5.8 9H3v6h2.8l5.2 5z"/><path class="off" d="m16 9 6 6m0-6-6 6"/><path class="on" d="M15 8.5a5 5 0 0 1 0 7M18.6 5a10 10 0 0 1 0 14"/></svg>
+        </button>
+        <button id="play" type="button" title="暂停旅程" aria-label="暂停旅程" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path class="off" d="M8.5 5.5v13m7-13v13" stroke-width="3"/><path class="on" d="m7.5 5 11 7-11 7Z" fill="currentColor"/></svg>
+        </button>
+        <button id="fullscreen" type="button" title="全屏" aria-label="全屏" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path class="off" d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/><path class="on" d="M4 9h5V4m6 0v5h5M9 20v-5H4m16 0h-5v5"/></svg>
+        </button>
+      </div>
+    </header>
+    <nav aria-label="选择视角">
+      <button data-mode="follow" aria-pressed="true" title="跟随列车 (1)">
+        <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="3.5"/><path d="M5 11h14M12 4v7M8 18l-3 3m11-3 3 3M8 21h8"/><path d="M9 14.5h.01m5.99 0h.01" stroke-width="2.4"/></svg>跟随列车
+      </button>
+      <button data-mode="cabin" aria-pressed="false" title="车厢视角 (2)">
+        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="4.5"/><path d="M4 8h16M4 16.8l4.7-4.5 4.1 3.5 3-2.8 4.2 4"/><circle cx="14.8" cy="11.1" r=".8" fill="currentColor" stroke="none"/></svg>车厢视角
+      </button>
+      <button data-mode="cinema" aria-pressed="false" title="电影运镜 (3)">
+        <svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="13.7" height="12" rx="2.5"/><path d="m16.2 10 5.3-3v10l-5.3-3"/></svg>电影运镜
+      </button>
+      <button data-mode="free" aria-pressed="false" title="自由探索 (4)">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.1"/><path d="m16.8 7.2-3.1 6.5-6.5 3.1 3.1-6.5Z"/></svg>自由探索
+      </button>
+    </nav>
+    <div role="status" id="hint"></div>
+  </div>
+  <div id="error" role="alert" hidden>请使用支持 WebGL 2 的浏览器，开启硬件加速后重新打开。</div>
+  <noscript>请启用 JavaScript 来体验这段海上旅程。</noscript>
+  <script>/* bundle */</script>
+  <!-- notices -->
+</body>
+</html>
