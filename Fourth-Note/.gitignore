@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+cache/
+reels_*/
+still_*.jpg
+/score.wav
+/The_Fourth_Note.mp4
