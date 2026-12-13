@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.blend[0-9]
+score.wav
+film.mp4
+test.mp4
