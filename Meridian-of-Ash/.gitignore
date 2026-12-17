@@ -1,0 +1,8 @@
+ash
+*.blend1
+__pycache__/
+camera.txt
+prototypes.bin
+silent.mp4
+breath.wav
+still*.ppm
