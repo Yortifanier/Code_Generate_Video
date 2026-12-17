@@ -1,0 +1,4 @@
+cache/
+lens
+__pycache__/
+*.blend[0-9]*

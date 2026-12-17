@@ -1,0 +1,94 @@
+[Script Info]
+Title: 来信
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CN,Noto Sans CJK SC,37,&H00FAF8F2,&H00FAF8F2,&H470A0703,&H80000000,0,0,0,0,100,100,1,0,1,1.6,1,2,80,80,43,1
+Style: RX,DejaVu Sans,21,&H00CEC3B4,&H00CEC3B4,&H400A0703,&H80000000,0,0,0,0,100,100,0.35,0,1,1,1,2,80,80,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.56,0:00:10.43,CN,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}这里是布宜诺斯艾利斯。能听见我们吗？
+Dialogue: 0,0:00:06.56,0:00:10.43,RX,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}Aquí Buenos Aires. ¿Nos reciben?
+Dialogue: 0,0:00:10.76,0:00:13.17,CN,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}你们会听见三个音。
+Dialogue: 0,0:00:10.76,0:00:13.17,RX,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}Van a oír tres notas.
+Dialogue: 0,0:00:13.50,0:00:17.46,CN,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}从前我就是这样叫女儿回家吃饭的。
+Dialogue: 0,0:00:13.50,0:00:17.46,RX,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}Así llamaba yo a mi hija para cenar.
+Dialogue: 0,0:00:26.96,0:00:30.51,CN,汉堡,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔汉堡〕 {\rCN}仪器读数一直是零。
+Dialogue: 0,0:00:26.96,0:00:30.51,RX,汉堡,0,0,0,,{\fad(110,180)}Das Messgerät zeigt immer wieder null.
+Dialogue: 0,0:00:30.84,0:00:34.45,CN,汉堡,0,0,0,,{\fad(110,180)}我们用一颗钻石校验过仪器。
+Dialogue: 0,0:00:30.84,0:00:34.45,RX,汉堡,0,0,0,,{\fad(110,180)}Wir haben es an einem Diamanten geprüft.
+Dialogue: 0,0:00:34.78,0:00:38.21,CN,汉堡,0,0,0,,{\fad(110,180)}钻石上再小的起伏，它都测得出来。
+Dialogue: 0,0:00:34.78,0:00:38.21,RX,汉堡,0,0,0,,{\fad(110,180)}Dort erkennt es jede Unebenheit.
+Dialogue: 0,0:00:46.16,0:00:49.14,CN,曼彻斯特,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔曼彻斯特〕 {\rCN}我们换了更短的波长。
+Dialogue: 0,0:00:46.16,0:00:49.14,RX,曼彻斯特,0,0,0,,{\fad(110,180)}We tried a shorter wavelength.
+Dialogue: 0,0:00:49.47,0:00:52.75,CN,曼彻斯特,0,0,0,,{\fad(110,180)}水滴依然没有散射光。
+Dialogue: 0,0:00:49.47,0:00:52.75,RX,曼彻斯特,0,0,0,,{\fad(110,180)}Still no scattered light from the drop.
+Dialogue: 0,0:00:53.08,0:00:57.41,CN,曼彻斯特,0,0,0,,{\fad(110,180)}在这个尺度上，它仍是一面完美的镜子。
+Dialogue: 0,0:00:53.08,0:00:57.41,RX,曼彻斯特,0,0,0,,{\fad(110,180)}Even at this scale, it's a perfect mirror.
+Dialogue: 0,0:01:05.36,0:01:08.43,CN,图卢兹,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔图卢兹〕 {\rCN}按理说，我们应该能看见原子的振动。
+Dialogue: 0,0:01:05.36,0:01:08.43,RX,图卢兹,0,0,0,,{\fad(110,180)}On devrait voir vibrer les atomes.
+Dialogue: 0,0:01:08.76,0:01:12.31,CN,图卢兹,0,0,0,,{\fad(110,180)}可它的表面没有任何动静。
+Dialogue: 0,0:01:08.76,0:01:12.31,RX,图卢兹,0,0,0,,{\fad(110,180)}Mais à la surface, rien ne bouge.
+Dialogue: 0,0:01:12.64,0:01:15.46,CN,图卢兹,0,0,0,,{\fad(110,180)}连向阳的那一面也一样。
+Dialogue: 0,0:01:12.64,0:01:15.46,RX,图卢兹,0,0,0,,{\fad(110,180)}Même du côté du soleil.
+Dialogue: 0,0:01:24.46,0:01:28.70,CN,都灵,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔都灵〕 {\rCN}想想把原子核束缚在一起的那种力。
+Dialogue: 0,0:01:24.46,0:01:28.70,RX,都灵,0,0,0,,{\fad(110,180)}Pensate alla forza che tiene insieme i nuclei.
+Dialogue: 0,0:01:29.03,0:01:32.90,CN,都灵,0,0,0,,{\fad(110,180)}如果它束缚住了整颗水滴呢？
+Dialogue: 0,0:01:29.03,0:01:32.90,RX,都灵,0,0,0,,{\fad(110,180)}E se tenesse insieme tutta la goccia?
+Dialogue: 0,0:01:42.06,0:01:44.89,CN,喀山,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔喀山〕 {\rCN}我们看见了一粒尘埃碰撞的痕迹。
+Dialogue: 0,0:01:42.06,0:01:44.89,RX,喀山,0,0,0,,{\fad(110,180)}Мы видим след от удара пылинки.
+Dialogue: 0,0:01:45.22,0:01:47.33,CN,喀山,0,0,0,,{\fad(110,180)}尘埃已经汽化了。
+Dialogue: 0,0:01:45.22,0:01:47.33,RX,喀山,0,0,0,,{\fad(110,180)}Пыль превратилась в пар.
+Dialogue: 0,0:01:47.66,0:01:50.90,CN,喀山,0,0,0,,{\fad(110,180)}水滴上却没有一道划痕。
+Dialogue: 0,0:01:47.66,0:01:50.90,RX,喀山,0,0,0,,{\fad(110,180)}А на капле нет ни одной царапины.
+Dialogue: 0,0:01:59.96,0:02:04.18,CN,开普敦,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔开普敦〕 {\rCN}舰上的合唱团凌晨四点就起床了。
+Dialogue: 0,0:01:59.96,0:02:04.18,RX,开普敦,0,0,0,,{\fad(110,180)}The ship's choir has been up since four.
+Dialogue: 0,0:02:04.51,0:02:08.62,CN,开普敦,0,0,0,,{\fad(110,180)}他们希望客人最先听见的
+Dialogue: 0,0:02:04.51,0:02:08.62,RX,开普敦,0,0,0,,{\fad(110,180)}They want the first thing our visitors hear
+Dialogue: 0,0:02:08.95,0:02:11.57,CN,开普敦,0,0,0,,{\fad(110,180)}是人的声音。
+Dialogue: 0,0:02:08.95,0:02:11.57,RX,开普敦,0,0,0,,{\fad(110,180)}to be a human voice.
+Dialogue: 0,0:02:18.06,0:02:21.74,CN,累西腓,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔累西腓〕 {\rCN}整座城市都熄了灯。
+Dialogue: 0,0:02:18.06,0:02:21.74,RX,累西腓,0,0,0,,{\fad(110,180)}A cidade inteira apagou as luzes.
+Dialogue: 0,0:02:22.07,0:02:24.95,CN,累西腓,0,0,0,,{\fad(110,180)}只留下桥上的灯火。
+Dialogue: 0,0:02:22.07,0:02:24.95,RX,累西腓,0,0,0,,{\fad(110,180)}Só a ponte ficou acesa.
+Dialogue: 0,0:02:25.28,0:02:29.15,CN,累西腓,0,0,0,,{\fad(110,180)}我们用这样的方式，向他们说一声欢迎。
+Dialogue: 0,0:02:25.28,0:02:29.15,RX,累西腓,0,0,0,,{\fad(110,180)}É o nosso jeito de dizer bem-vindos.
+Dialogue: 0,0:02:38.56,0:02:42.76,CN,里昂,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔里昂〕 {\rCN}学校里的每个孩子都画了自己的家。
+Dialogue: 0,0:02:38.56,0:02:42.76,RX,里昂,0,0,0,,{\fad(110,180)}À l'école, chaque enfant a dessiné sa maison.
+Dialogue: 0,0:02:43.09,0:02:46.04,CN,里昂,0,0,0,,{\fad(110,180)}今天早上，我们把画发了出去。
+Dialogue: 0,0:02:43.09,0:02:46.04,RX,里昂,0,0,0,,{\fad(110,180)}On a envoyé les dessins ce matin.
+Dialogue: 0,0:02:46.37,0:02:49.13,CN,里昂,0,0,0,,{\fad(110,180)}这样，他们就知道去哪儿找我们了。
+Dialogue: 0,0:02:46.37,0:02:49.13,RX,里昂,0,0,0,,{\fad(110,180)}Ils sauront où nous trouver.
+Dialogue: 0,0:02:58.46,0:03:02.71,CN,珀斯,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔珀斯〕 {\rCN}等等，我看见了另一支编队。
+Dialogue: 0,0:02:58.46,0:03:02.71,RX,珀斯,0,0,0,,{\fad(110,180)}Wait. I'm getting a second formation.
+Dialogue: 0,0:03:03.04,0:03:07.35,CN,珀斯,0,0,0,,{\fad(110,180)}他们的灯和我们的灯同时亮起。
+Dialogue: 0,0:03:03.04,0:03:07.35,RX,珀斯,0,0,0,,{\fad(110,180)}Every light comes on at the same time as ours.
+Dialogue: 0,0:03:07.68,0:03:10.38,CN,珀斯,0,0,0,,{\fad(110,180)}那片银光里，是我们自己。
+Dialogue: 0,0:03:07.68,0:03:10.38,RX,珀斯,0,0,0,,{\fad(110,180)}That's us in the silver.
+Dialogue: 0,0:03:19.36,0:03:21.97,CN,波恩,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔波恩〕 {\rCN}多美的一份礼物啊。
+Dialogue: 0,0:03:19.36,0:03:21.97,RX,波恩,0,0,0,,{\fad(110,180)}Was für ein schönes Geschenk.
+Dialogue: 0,0:03:22.30,0:03:26.26,CN,波恩,0,0,0,,{\fad(110,180)}我们第一次看见所有人站在一起。
+Dialogue: 0,0:03:22.30,0:03:26.26,RX,波恩,0,0,0,,{\fad(110,180)}Zum ersten Mal sehen wir uns alle zusammen.
+Dialogue: 0,0:03:26.59,0:03:29.48,CN,波恩,0,0,0,,{\fad(110,180)}就像他们眼里的我们。
+Dialogue: 0,0:03:26.59,0:03:29.48,RX,波恩,0,0,0,,{\fad(110,180)}So, wie sie uns sehen.
+Dialogue: 0,0:03:39.96,0:03:43.86,CN,巴勒莫,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔巴勒莫〕 {\rCN}在港口，船只会一起鸣笛。
+Dialogue: 0,0:03:39.96,0:03:43.86,RX,巴勒莫,0,0,0,,{\fad(110,180)}In porto le navi suonano tutte insieme.
+Dialogue: 0,0:03:44.19,0:03:47.13,CN,巴勒莫,0,0,0,,{\fad(110,180)}到了这里，我们就亮起灯。
+Dialogue: 0,0:03:44.19,0:03:47.13,RX,巴勒莫,0,0,0,,{\fad(110,180)}Quassù accendiamo le luci.
+Dialogue: 0,0:03:47.46,0:03:50.37,CN,巴勒莫,0,0,0,,{\fad(110,180)}你看，它们多亮啊。
+Dialogue: 0,0:03:47.46,0:03:50.37,RX,巴勒莫,0,0,0,,{\fad(110,180)}Guardate come brillano.
+Dialogue: 0,0:03:57.86,0:04:02.09,CN,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}这里是布宜诺斯艾利斯。还是那个信号。
+Dialogue: 0,0:03:57.86,0:04:02.09,RX,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}Aquí Buenos Aires. La misma señal.
+Dialogue: 0,0:04:02.42,0:04:06.16,CN,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}三个音。还记得吗？
+Dialogue: 0,0:04:02.42,0:04:06.16,RX,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}Tres notas. ¿Se acuerdan?
+Dialogue: 0,0:04:09.56,0:04:12.50,CN,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}我想，他们在回信了。
+Dialogue: 0,0:04:09.56,0:04:12.50,RX,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}Creo que nos contestan.
+Dialogue: 0,0:05:04.26,0:05:06.49,CN,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}{\fs25\c&HCFBA96&}〔布宜诺斯艾利斯〕 {\rCN}能听见我们吗？
+Dialogue: 0,0:05:04.26,0:05:06.49,RX,布宜诺斯艾利斯,0,0,0,,{\fad(110,180)}¿Nos reciben?
